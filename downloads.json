@@ -1,0 +1,60 @@
+{
+    "generated":  "2026-11-29 19:43",
+    "page":  "https://github.com/bmgjet/RustBuildDownloads/releases/latest",
+    "release":  {
+                    "version":  "0.24",
+                    "notes":  [
+                                  "DeepSea Zone overlay: a new checkbox in View ▸ Overlays ▸ DeepSea Zone draws the server\u0027s DeepSea bounds as one translucent blue cube (4000 m wide around x -5900, z 0, west of the map) with bright edges and a label, using the same bounds and 250 m radiation edge band the server does. (by bmgjet).",
+                                  "Fix Rail Nodes window: Tools ▸ Map ▸ Fix Rail Nodes… lists every rail path with the state of its first and last node and how many paths aren\u0027t joined to another rail path or a prefab rail end (same position within 0.1 m). Set the snap distance (5 m by default, remembered), then Apply: it selects each loose path\u0027s first then last node, snaps them with the nearest-rail-node rule inside that distance, turns the last segment onto the track, and keeps the whole run as one undo step. (by bmgjet).",
+                                  "MCP builder tools and map data: ImTheNewGuy\u0027s merged work lets MCP name placed prefabs and add / move / list / delete markers (player starts, NPC waypoints, spawn spots), read and set per-entity settings, export placed prefabs as JSON, duplicate prefabs as arrays or mirror images, build with the planner\u0027s sockets (block_sockets / block_attach), and take sized screenshots. It also gives sized / world-bound results and surface placement / snapping for prefabs. (thanks to ImTheNewGuy).",
+                                  "MCP raycast, planner and duplicate fixes: ImTheNewGuy added MCP raycast in any direction against prefabs and terrain (walls, doors, headroom, rings, roofs), made the planner read deploy volumes\u0027 entity lists so foundations form an L, made locked prefabs refuse profile / IO edits, carried entity settings, four IO fields and block joins through duplicate / paste, reset the building block caches when a map is cleared, and documented the exact euler order. (thanks to ImTheNewGuy)."
+                              ]
+                },
+    "downloads":  [
+                      {
+                          "kind":  "win64",
+                          "file":  "RustBuildEditor-0.24-win64.zip",
+                          "version":  "0.24",
+                          "bytes":  139480511,
+                          "date":  "2026-11-29 15:14",
+                          "sha256":  "5c660278f2d21d2333dd3c91c902bdd559c97e3e53d8e4373bd0f8252a39858c",
+                          "url":  "https://github.com/bmgjet/RustBuildDownloads/releases/download/v0.24/RustBuildEditor-0.24-win64.zip"
+                      },
+                      {
+                          "kind":  "winarm64",
+                          "file":  "RustBuildEditor-0.24-winarm64.zip",
+                          "version":  "0.24",
+                          "bytes":  149423192,
+                          "date":  "2026-11-29 15:15",
+                          "sha256":  "09f392d0030e4c213bd6ddb81ca413483250b59c5861bf97ab5f10108099b753",
+                          "url":  "https://github.com/bmgjet/RustBuildDownloads/releases/download/v0.24/RustBuildEditor-0.24-winarm64.zip"
+                      },
+                      {
+                          "kind":  "linux",
+                          "file":  "RustBuild-linux-x86_64.tar.gz",
+                          "version":  "0.24",
+                          "bytes":  138414729,
+                          "date":  "2026-11-29 15:15",
+                          "sha256":  "d4e54308d84b6abb04e850c2162068d928c10b56fb2fdd81a08419f7bc52977c",
+                          "url":  "https://github.com/bmgjet/RustBuildDownloads/releases/download/v0.24/RustBuild-linux-x86_64.tar.gz"
+                      },
+                      {
+                          "kind":  "linuxarm64",
+                          "file":  "RustBuild-linux-arm64.tar.gz",
+                          "version":  "0.24",
+                          "bytes":  143996056,
+                          "date":  "2026-11-29 15:16",
+                          "sha256":  "aaf98217ef2bbf019346bafd3b0388cd0a6ced5825c0121365f40911edd00eb9",
+                          "url":  "https://github.com/bmgjet/RustBuildDownloads/releases/download/v0.24/RustBuild-linux-arm64.tar.gz"
+                      },
+                      {
+                          "kind":  "android",
+                          "file":  "RustBuild-arm64.apk",
+                          "version":  "0.24",
+                          "bytes":  149906373,
+                          "date":  "2026-11-29 15:17",
+                          "sha256":  "09623218ed57a29aa9151179f06604c0d456e602387552ab6d40bb23d2e3aa63",
+                          "url":  "https://github.com/bmgjet/RustBuildDownloads/releases/download/v0.24/RustBuild-arm64.apk"
+                      }
+                  ]
+}
