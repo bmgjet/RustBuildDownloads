@@ -2,18 +2,17 @@
     "ok":  true,
     "latest":  false,
     "current":  "",
-    "version":  "0.24",
+    "version":  "0.25",
     "os":  "winarm64",
-    "file":  "RustBuildEditor-0.24-winarm64.zip",
-    "url":  "https://github.com/bmgjet/RustBuildDownloads/releases/download/v0.24/RustBuildEditor-0.24-winarm64.zip",
-    "page":  "https://github.com/bmgjet/RustBuildDownloads/releases/tag/v0.24",
-    "bytes":  149423192,
-    "sha256":  "09f392d0030e4c213bd6ddb81ca413483250b59c5861bf97ab5f10108099b753",
-    "date":  "2026-11-29 15:15",
+    "file":  "RustBuildEditor-0.25-winarm64.zip",
+    "url":  "https://github.com/bmgjet/RustBuildDownloads/releases/download/v0.25/RustBuildEditor-0.25-winarm64.zip",
+    "page":  "https://github.com/bmgjet/RustBuildDownloads/releases/tag/v0.25",
+    "bytes":  148449733,
+    "sha256":  "92d7e19b66a1c148efc8fc39d660df884ac0388f4cfac4878e87fb63b8240e51",
+    "date":  "2026-11-30 10:08",
     "notes":  [
-                  "DeepSea Zone overlay: a new checkbox in View ▸ Overlays ▸ DeepSea Zone draws the server\u0027s DeepSea bounds as one translucent blue cube (4000 m wide around x -5900, z 0, west of the map) with bright edges and a label, using the same bounds and 250 m radiation edge band the server does. (by bmgjet).",
-                  "Fix Rail Nodes window: Tools ▸ Map ▸ Fix Rail Nodes… lists every rail path with the state of its first and last node and how many paths aren\u0027t joined to another rail path or a prefab rail end (same position within 0.1 m). Set the snap distance (5 m by default, remembered), then Apply: it selects each loose path\u0027s first then last node, snaps them with the nearest-rail-node rule inside that distance, turns the last segment onto the track, and keeps the whole run as one undo step. (by bmgjet).",
-                  "MCP builder tools and map data: ImTheNewGuy\u0027s merged work lets MCP name placed prefabs and add / move / list / delete markers (player starts, NPC waypoints, spawn spots), read and set per-entity settings, export placed prefabs as JSON, duplicate prefabs as arrays or mirror images, build with the planner\u0027s sockets (block_sockets / block_attach), and take sized screenshots. It also gives sized / world-bound results and surface placement / snapping for prefabs. (thanks to ImTheNewGuy).",
-                  "MCP raycast, planner and duplicate fixes: ImTheNewGuy added MCP raycast in any direction against prefabs and terrain (walls, doors, headroom, rings, roofs), made the planner read deploy volumes\u0027 entity lists so foundations form an L, made locked prefabs refuse profile / IO edits, carried entity settings, four IO fields and block joins through duplicate / paste, reset the building block caches when a map is cleared, and documented the exact euler order. (thanks to ImTheNewGuy)."
+                  "Optimize imported 3D models: Tools ▸ Map ▸ Optimize 3D Model Data… lists every imported 3D model stored in the map, with how many placements use it, its triangles, textures and stored size. Select one and change the settings: Simplify the mesh with Keep triangles from 5 to 100 %, limit the Max texture size (4096 down to 256 px), choose PNG, Lossy WebP or JPEG and its Texture quality, or drop tangents and vertex colours. The optimized model gets a new content ID, so every placement keeps its position, rotation and scale and the old model stays until you clean or save; Clean Map Data removes stored models nothing uses and folds the layers into one entry. Both Optimize Selected and Clean Map Data are one undo step. Click a column header to sort the list (Model, Placed, Triangles, Textures, Stored); numeric columns start with the largest first.",
+                  "Compare an optimized model before applying it: Preview… in Optimize 3D Model Data rebuilds a copy of the selected model with the current settings and shows the original and optimized result side by side in two 3D views, plus the triangle and texture estimates and the packed size before and after. Apply Optimized then uses that prepared result; Cancel leaves the map unchanged. The window also reports the file-size savings after Save, for example 67.2 MB → 24.7 MB.",
+                  "Model-heavy maps open and save faster: loading, viewing, placing and saving imported 3D models no longer writes a temporary ZIP file to disk and reads it back: Rust Build reads the model entries directly from the map\u0027s data layers in memory. On our 610-model, 87,101-placement test map this removes a 38-second temporary-file write, and opening the map, the Map Data model list, model previews and Save use less temporary disk space."
               ]
 }
