@@ -1,5 +1,5 @@
 {
-    "generated":  "2026-12-01 21:31",
+    "generated":  "2026-12-01 21:56",
     "page":  "https://github.com/bmgjet/RustBuildDownloads/releases/latest",
     "release":  {
                     "version":  "0.26",
@@ -23,39 +23,39 @@
                       },
                       {
                           "kind":  "winarm64",
-                          "file":  "RustBuildEditor-0.25-winarm64.zip",
-                          "version":  "0.25",
-                          "bytes":  148449733,
-                          "date":  "2026-11-30 10:08",
-                          "sha256":  "92d7e19b66a1c148efc8fc39d660df884ac0388f4cfac4878e87fb63b8240e51",
-                          "url":  "https://github.com/bmgjet/RustBuildDownloads/releases/download/v0.25/RustBuildEditor-0.25-winarm64.zip"
+                          "file":  "RustBuildEditor-0.26-winarm64.zip",
+                          "version":  "0.26",
+                          "bytes":  148502261,
+                          "date":  "2026-12-01 21:45",
+                          "sha256":  "90568ad5c43f6d200e4edc22867ff075df795412903fe8118585349eb01bd778",
+                          "url":  "https://github.com/bmgjet/RustBuildDownloads/releases/download/v0.26/RustBuildEditor-0.26-winarm64.zip"
                       },
                       {
                           "kind":  "linux",
                           "file":  "RustBuild-linux-x86_64.tar.gz",
-                          "version":  "0.25",
-                          "bytes":  137441277,
-                          "date":  "2026-11-30 10:09",
-                          "sha256":  "ae0f9f310253bde12fcec1656ac32555ce4465b72670d3ff9c35df55adce42f7",
-                          "url":  "https://github.com/bmgjet/RustBuildDownloads/releases/download/v0.25/RustBuild-linux-x86_64.tar.gz"
+                          "version":  "0.26",
+                          "bytes":  137493813,
+                          "date":  "2026-12-01 21:47",
+                          "sha256":  "0bedf43788f53e5efb4d317054146d4ee252c11366f65312c1ba069ca9c6d1a5",
+                          "url":  "https://github.com/bmgjet/RustBuildDownloads/releases/download/v0.26/RustBuild-linux-x86_64.tar.gz"
                       },
                       {
                           "kind":  "linuxarm64",
                           "file":  "RustBuild-linux-arm64.tar.gz",
-                          "version":  "0.25",
-                          "bytes":  143022638,
-                          "date":  "2026-11-30 10:10",
-                          "sha256":  "96e788eceb25a9d454d0a9514078c1583abd85e3673f9d48982daeaacda94d39",
-                          "url":  "https://github.com/bmgjet/RustBuildDownloads/releases/download/v0.25/RustBuild-linux-arm64.tar.gz"
+                          "version":  "0.26",
+                          "bytes":  143075170,
+                          "date":  "2026-12-01 21:48",
+                          "sha256":  "dc0edea2fd895531e129662802c6930838f381ff2e588ffd19bfd58742f25783",
+                          "url":  "https://github.com/bmgjet/RustBuildDownloads/releases/download/v0.26/RustBuild-linux-arm64.tar.gz"
                       },
                       {
                           "kind":  "android",
                           "file":  "RustBuild-arm64.apk",
-                          "version":  "0.25",
-                          "bytes":  148935738,
-                          "date":  "2026-11-30 10:11",
-                          "sha256":  "d7123277286e8b4fd171dc7dd003d654072f5aff932a3d0e0862d8c2112d5265",
-                          "url":  "https://github.com/bmgjet/RustBuildDownloads/releases/download/v0.25/RustBuild-arm64.apk"
+                          "version":  "0.26",
+                          "bytes":  148985124,
+                          "date":  "2026-12-01 21:50",
+                          "sha256":  "5865131dd84eaf786243b803fe21f08a359b711f53ae9c6ae17914b0668374d3",
+                          "url":  "https://github.com/bmgjet/RustBuildDownloads/releases/download/v0.26/RustBuild-arm64.apk"
                       }
                   ]
 }

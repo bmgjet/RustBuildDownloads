@@ -2,17 +2,19 @@
     "ok":  true,
     "latest":  false,
     "current":  "",
-    "version":  "0.25",
+    "version":  "0.26",
     "os":  "linux",
     "file":  "RustBuild-linux-x86_64.tar.gz",
-    "url":  "https://github.com/bmgjet/RustBuildDownloads/releases/download/v0.25/RustBuild-linux-x86_64.tar.gz",
-    "page":  "https://github.com/bmgjet/RustBuildDownloads/releases/tag/v0.25",
-    "bytes":  137441277,
-    "sha256":  "ae0f9f310253bde12fcec1656ac32555ce4465b72670d3ff9c35df55adce42f7",
-    "date":  "2026-11-30 10:09",
+    "url":  "https://github.com/bmgjet/RustBuildDownloads/releases/download/v0.26/RustBuild-linux-x86_64.tar.gz",
+    "page":  "https://github.com/bmgjet/RustBuildDownloads/releases/tag/v0.26",
+    "bytes":  137493813,
+    "sha256":  "0bedf43788f53e5efb4d317054146d4ee252c11366f65312c1ba069ca9c6d1a5",
+    "date":  "2026-12-01 21:47",
     "notes":  [
-                  "Optimize imported 3D models: Tools ▸ Map ▸ Optimize 3D Model Data… lists every imported 3D model stored in the map, with how many placements use it, its triangles, textures and stored size. Select one and change the settings: Simplify the mesh with Keep triangles from 5 to 100 %, limit the Max texture size (4096 down to 256 px), choose PNG, Lossy WebP or JPEG and its Texture quality, or drop tangents and vertex colours. The optimized model gets a new content ID, so every placement keeps its position, rotation and scale and the old model stays until you clean or save; Clean Map Data removes stored models nothing uses and folds the layers into one entry. Both Optimize Selected and Clean Map Data are one undo step. Click a column header to sort the list (Model, Placed, Triangles, Textures, Stored); numeric columns start with the largest first.",
-                  "Compare an optimized model before applying it: Preview… in Optimize 3D Model Data rebuilds a copy of the selected model with the current settings and shows the original and optimized result side by side in two 3D views, plus the triangle and texture estimates and the packed size before and after. Apply Optimized then uses that prepared result; Cancel leaves the map unchanged. The window also reports the file-size savings after Save, for example 67.2 MB → 24.7 MB.",
-                  "Model-heavy maps open and save faster: loading, viewing, placing and saving imported 3D models no longer writes a temporary ZIP file to disk and reads it back: Rust Build reads the model entries directly from the map\u0027s data layers in memory. On our 610-model, 87,101-placement test map this removes a 38-second temporary-file write, and opening the map, the Map Data model list, model previews and Save use less temporary disk space."
+                  "Prefab Library icons: View as ▸ Icons shows each prefab and imported 3D model as a rendered picture in a grid: search and tick types as before, hover a picture for its name, click to arm it, double-click to place it, drag it onto the map or right-click for the same menu. Preferences ▸ General ▸ Prefab icon size makes the pictures 48 to 160 px, and the preview\u0027s ↻ 90° button turns the selected prefab (and its icon) a quarter turn, remembered per prefab. Cached pictures are read in background batches and are dropped when Rust Build or the game data changes, so a library full of icons comes back quickly.",
+                  "Prefab Library icons now fit video memory and search results: only the pictures on screen are rendered as you scroll, and no more than 512 icon textures are kept in video memory at once; the selected prefab is drawn first. A search or type filter renders every hit when there are up to 512, so a filtered icon grid no longer shows blank tiles. Leaving View as ▸ Icons or hiding the library releases all of its pictures, while the disk cache is kept for next time. Clear now clears the search box as well as every type tick, and the library title no longer shows [Tab hide].",
+                  "One placement ghost, and R works in the library: arming a prefab, dragging one in, or arming a custom group now replaces the other preview instead of leaving both ghosts in the view. In the Prefab Library, R / Shift+R turns the armed prefab\u0027s ghost 45° (the other way with Shift), a custom group 15°, or the selection when nothing is armed; the tree and icon grid no longer use R to jump to names starting with r. Placing or cancelling clears the rotation offset, so the next prefab starts upright.",
+                  "Replace prefabs from the Inspector: select prefabs and click Replace Prefab… in the Inspector to open the Replace Prefabs window and choose the new prefab there: Choose Replacement… opens a searchable list of every game prefab and imported 3D model, so the replacement no longer has to be armed in the Prefab Library first. Offsets, Replace Selected and Replace All work as before, and the Prefab Library still provides the replacement when the tool has none.",
+                  "Optimize several imported 3D models at once: Optimize 3D Model Data now lets Ctrl / Shift-click pick several models, and Select All picks the list. Optimize Selected rebuilds every selected model with the same settings as one undo step, keeps every placement in place, reports the combined size before and after, and skips models that are external, missing, unreadable or unused. Preview still shows one model at a time; clicking a row selects all of its columns, so Ctrl / Shift and column sorting keep working."
               ]
 }
