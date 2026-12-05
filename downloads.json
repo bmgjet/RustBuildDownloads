@@ -1,61 +1,60 @@
 {
-    "generated":  "2026-12-01 21:56",
+    "generated":  "2026-12-06 02:58",
     "page":  "https://github.com/bmgjet/RustBuildDownloads/releases/latest",
     "release":  {
-                    "version":  "0.26",
+                    "version":  "0.27",
                     "notes":  [
-                                  "Prefab Library icons: View as ▸ Icons shows each prefab and imported 3D model as a rendered picture in a grid: search and tick types as before, hover a picture for its name, click to arm it, double-click to place it, drag it onto the map or right-click for the same menu. Preferences ▸ General ▸ Prefab icon size makes the pictures 48 to 160 px, and the preview\u0027s ↻ 90° button turns the selected prefab (and its icon) a quarter turn, remembered per prefab. Cached pictures are read in background batches and are dropped when Rust Build or the game data changes, so a library full of icons comes back quickly.",
-                                  "Prefab Library icons now fit video memory and search results: only the pictures on screen are rendered as you scroll, and no more than 512 icon textures are kept in video memory at once; the selected prefab is drawn first. A search or type filter renders every hit when there are up to 512, so a filtered icon grid no longer shows blank tiles. Leaving View as ▸ Icons or hiding the library releases all of its pictures, while the disk cache is kept for next time. Clear now clears the search box as well as every type tick, and the library title no longer shows [Tab hide].",
-                                  "One placement ghost, and R works in the library: arming a prefab, dragging one in, or arming a custom group now replaces the other preview instead of leaving both ghosts in the view. In the Prefab Library, R / Shift+R turns the armed prefab\u0027s ghost 45° (the other way with Shift), a custom group 15°, or the selection when nothing is armed; the tree and icon grid no longer use R to jump to names starting with r. Placing or cancelling clears the rotation offset, so the next prefab starts upright.",
-                                  "Replace prefabs from the Inspector: select prefabs and click Replace Prefab… in the Inspector to open the Replace Prefabs window and choose the new prefab there: Choose Replacement… opens a searchable list of every game prefab and imported 3D model, so the replacement no longer has to be armed in the Prefab Library first. Offsets, Replace Selected and Replace All work as before, and the Prefab Library still provides the replacement when the tool has none.",
-                                  "Optimize several imported 3D models at once: Optimize 3D Model Data now lets Ctrl / Shift-click pick several models, and Select All picks the list. Optimize Selected rebuilds every selected model with the same settings as one undo step, keeps every placement in place, reports the combined size before and after, and skips models that are external, missing, unreadable or unused. Preview still shows one model at a time; clicking a row selects all of its columns, so Ctrl / Shift and column sorting keep working."
+                                  "Triggers And Colliders: Tools ▸ Triggers And Colliders is a new live window for checking what the camera is standing in: fly the camera and it lists, every 0.25 s, the trigger volumes and colliders it is inside or within 0.35 m of. Each row shows whether it is a trigger or collider, its shape (box, sphere, capsule or mesh), the prefab or monument that owns it, its layer and the camera depth in metres; mesh colliders are tested by their bounds. It reads the volumes built from prefabs and monuments plus trigger volumes placed since the map was opened, and Copy list puts the camera position and every row on the clipboard.",
+                                  "Trigger and collider distances in world metres: the live reading now measures every shape in world units, including scaled monuments: a radiation sphere with scale 500 and radius 0.5 is a 250 m sphere, so standing inside a monument no longer says it contains the camera from almost 250 m away. Boxes use their per-axis scale, capsules use world end points and radius, and the distance says how deeply the camera is inside or how far it is from the surface.",
+                                  "Optimized 3D models keep their transparency: the 3D model optimizer no longer decides that a material is see-through just because its base-colour texture has an alpha channel. It keeps the model’s own glTF alpha mode, so opaque textures with unused or zero alpha no longer turn a model invisible or too transparent. Models optimized with an earlier build that came out invisible need optimizing again from their original file.",
+                                  "Choosing models to optimize: in Optimize 3D Model Data, a click now selects the whole row, and Ctrl / Shift-click adds or removes whole rows instead of leaving some columns selected; sorting or clicking a different column keeps the same models selected, and Optimize Selected acts on every row shown as selected."
                               ]
                 },
     "downloads":  [
                       {
                           "kind":  "win64",
-                          "file":  "RustBuildEditor-0.26-win64.zip",
-                          "version":  "0.26",
-                          "bytes":  138559563,
-                          "date":  "2026-12-01 21:19",
-                          "sha256":  "1f489aa61cbd58312812bbe28ac627c1af8df96ab00048a911cf140de115e447",
-                          "url":  "https://github.com/bmgjet/RustBuildDownloads/releases/download/v0.26/RustBuildEditor-0.26-win64.zip"
+                          "file":  "RustBuildEditor-0.27-win64.zip",
+                          "version":  "0.27",
+                          "bytes":  138577127,
+                          "date":  "2026-12-06 02:44",
+                          "sha256":  "575e345806014fa108f34ff517b1dded81f59e671b8eaa5302728844f026cc2a",
+                          "url":  "https://github.com/bmgjet/RustBuildDownloads/releases/download/v0.27/RustBuildEditor-0.27-win64.zip"
                       },
                       {
                           "kind":  "winarm64",
-                          "file":  "RustBuildEditor-0.26-winarm64.zip",
-                          "version":  "0.26",
-                          "bytes":  148502261,
-                          "date":  "2026-12-01 21:45",
-                          "sha256":  "90568ad5c43f6d200e4edc22867ff075df795412903fe8118585349eb01bd778",
-                          "url":  "https://github.com/bmgjet/RustBuildDownloads/releases/download/v0.26/RustBuildEditor-0.26-winarm64.zip"
+                          "file":  "RustBuildEditor-0.27-winarm64.zip",
+                          "version":  "0.27",
+                          "bytes":  148519836,
+                          "date":  "2026-12-06 02:47",
+                          "sha256":  "1756699d5360e1c7ba3fdd8e0b0f7dbaae6c3a44972a9dd76bc923371460ebf9",
+                          "url":  "https://github.com/bmgjet/RustBuildDownloads/releases/download/v0.27/RustBuildEditor-0.27-winarm64.zip"
                       },
                       {
                           "kind":  "linux",
                           "file":  "RustBuild-linux-x86_64.tar.gz",
-                          "version":  "0.26",
-                          "bytes":  137493813,
-                          "date":  "2026-12-01 21:47",
-                          "sha256":  "0bedf43788f53e5efb4d317054146d4ee252c11366f65312c1ba069ca9c6d1a5",
-                          "url":  "https://github.com/bmgjet/RustBuildDownloads/releases/download/v0.26/RustBuild-linux-x86_64.tar.gz"
+                          "version":  "0.27",
+                          "bytes":  137511397,
+                          "date":  "2026-12-06 02:48",
+                          "sha256":  "ec1dd83d36cb874a2e249363e07fdc8294734e7fa7269dfd052d9b8fe2dfe66d",
+                          "url":  "https://github.com/bmgjet/RustBuildDownloads/releases/download/v0.27/RustBuild-linux-x86_64.tar.gz"
                       },
                       {
                           "kind":  "linuxarm64",
                           "file":  "RustBuild-linux-arm64.tar.gz",
-                          "version":  "0.26",
-                          "bytes":  143075170,
-                          "date":  "2026-12-01 21:48",
-                          "sha256":  "dc0edea2fd895531e129662802c6930838f381ff2e588ffd19bfd58742f25783",
-                          "url":  "https://github.com/bmgjet/RustBuildDownloads/releases/download/v0.26/RustBuild-linux-arm64.tar.gz"
+                          "version":  "0.27",
+                          "bytes":  143092691,
+                          "date":  "2026-12-06 02:51",
+                          "sha256":  "43fa008c23d91eddd1d9823ed0516e124b8d358cd898ccc7d967198aba1b49c8",
+                          "url":  "https://github.com/bmgjet/RustBuildDownloads/releases/download/v0.27/RustBuild-linux-arm64.tar.gz"
                       },
                       {
                           "kind":  "android",
                           "file":  "RustBuild-arm64.apk",
-                          "version":  "0.26",
-                          "bytes":  148985124,
-                          "date":  "2026-12-01 21:50",
-                          "sha256":  "5865131dd84eaf786243b803fe21f08a359b711f53ae9c6ae17914b0668374d3",
-                          "url":  "https://github.com/bmgjet/RustBuildDownloads/releases/download/v0.26/RustBuild-arm64.apk"
+                          "version":  "0.27",
+                          "bytes":  149005721,
+                          "date":  "2026-12-06 02:54",
+                          "sha256":  "428d1b714e033c57f1a7d04a59af0672c96533d7002011c2b9b55f8a1e56a8b2",
+                          "url":  "https://github.com/bmgjet/RustBuildDownloads/releases/download/v0.27/RustBuild-arm64.apk"
                       }
                   ]
 }
