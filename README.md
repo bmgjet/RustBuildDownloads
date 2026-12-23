@@ -1,16 +1,13 @@
-# Rust Build downloads
+# Rust Build has moved
 
-Public downloads, release notes and update data for **Rust Build**, the standalone map editor for Rust.
+**Rust Build is now open source, and lives at https://github.com/bmgjet/Rust_Build**
 
-- **Downloads:** https://github.com/bmgjet/RustBuildDownloads/releases/latest
-- **Release notes:** `notes.json`
-- **All published archives** (name, version, size, SHA-256, download URL): `downloads.json`
-- **Update check data:** `update/<win64|winarm64|linux|linuxarm64|android>.json`
+- **Download the current version:** https://github.com/bmgjet/Rust_Build/releases
+- **How-to:** https://github.com/bmgjet/Rust_Build/blob/main/docs/README.md
+- **Change log:** https://github.com/bmgjet/Rust_Build/blob/main/CHANGELOG.md
 
-The editor reads the update file for its platform straight from this repository
-(`https://raw.githubusercontent.com/bmgjet/RustBuildDownloads/main/update/<os>.json`).
-The website's download buttons point at the release assets here.
+This repository only stays for a while so that 0.x versions can find the update (**Help ▸ Check for Updates…**).
+It will be closed later, so please update.
 
-Published automatically by `website\tools\publish_github.ps1` (`publish_github.bat`) in
-[bmgjet/RustBuild](https://github.com/bmgjet/RustBuild) after a build. The archives are
-release assets, so GitHub's download CDN serves them; they are not stored in this git repo.
+Updating from 0.x: extract the new zip over your Rust Build folder. A lot of the rendering has changed: if anything
+doesn't look right, use **Help ▸ Clear All Data and Settings…** once. Your saved maps, presets and custom prefabs stay.
